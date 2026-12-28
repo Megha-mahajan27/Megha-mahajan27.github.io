@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Megha Mahajan, 2026 computer science graduate and Java full-stack developer based in Bengaluru. Explore Spring Boot, Java, SQL and computer vision projects.">
+  <title>Megha Mahajan | Java Full Stack Developer</title>
+  <style>
+    :root { --bg:#101e20; --panel:#172829; --line:#304747; --text:#f1f5ef; --muted:#b8c9c3; --accent:#b5ef9b; --ink:#102516; --radius:18px; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; font:16px/1.65 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif; background:var(--bg); color:var(--text); }
+    a { color:inherit; }
+    a:focus-visible,button:focus-visible { outline:3px solid var(--accent); outline-offset:5px; }
+    .wrap { width:min(1100px,calc(100% - 48px)); margin:0 auto; }
+    .nav { display:flex; align-items:center; justify-content:space-between; padding:22px 0; border-bottom:1px solid var(--line); gap:20px; }
+    .brand { color:var(--accent); font-weight:800; text-decoration:none; letter-spacing:.06em; }
+    .navlinks { display:flex; flex-wrap:wrap; gap:20px; align-items:center; }
+    .navlinks a { color:var(--muted); text-decoration:none; font-size:.88rem; }
+    .navlinks a:hover { color:var(--accent); }
+    .hero { min-height:530px; display:grid; grid-template-columns:1.4fr .7fr; align-items:center; gap:55px; padding:76px 0 64px; }
+    .eyebrow { color:var(--accent); text-transform:uppercase; font-size:.76rem; letter-spacing:.16em; font-weight:750; }
+    h1 { font-size:clamp(3.2rem,7vw,6.7rem); font-weight:760; line-height:.98; letter-spacing:-.07em; margin:16px 0; }
+    .role { font-size:clamp(1.25rem,2.5vw,1.85rem); margin:20px 0 10px; font-weight:650; color:var(--accent); }
+    .intro { color:var(--muted); font-size:1.1rem; max-width:650px; }
+    .actions { display:flex; gap:12px; flex-wrap:wrap; margin-top:26px; }
+    .btn { display:inline-flex; align-items:center; justify-content:center; padding:12px 20px; font-weight:700; border-radius:10px; text-decoration:none; min-height:46px; border:1px solid var(--line); }
+    .primary { background:var(--accent); color:var(--ink); border-color:var(--accent); }
+    .btn:hover { border-color:var(--accent); transform:translateY(-1px); }
+    .hero-card { display:flex; flex-direction:column; justify-content:center; min-height:290px; border:1px solid var(--line); border-radius:24px; background:radial-gradient(circle at 80% 0%,#274e3a,transparent 65%),var(--panel); padding:28px; }
+    .monogram { font-size:5.2rem; font-weight:800; line-height:1; letter-spacing:-.09em; color:var(--accent); border-bottom:1px solid #47644d; padding-bottom:26px; margin-bottom:22px; }
+    .status { display:flex; align-items:center; gap:10px; font-size:.9rem; }
+    .dot { width:9px; height:9px; border-radius:50%; background:var(--accent); box-shadow:0 0 0 5px #b5ef9b20; }
+    .label { color:var(--muted); font-size:.84rem; }
+    section { padding:60px 0; border-top:1px solid var(--line); scroll-margin-top:16px; }
+    .sec-head { display:flex; justify-content:space-between; align-items:end; gap:20px; margin-bottom:26px; }
+    h2 { margin:4px 0 0; font-size:clamp(1.86rem,4vw,3rem); line-height:1.12; letter-spacing:-.04em; }
+    h3 { margin:0; font-size:1.23rem; line-height:1.35; letter-spacing:-.02em; }
+    p { margin:8px 0; }
+    .muted { color:var(--muted); }
+    .grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:var(--radius); padding:24px; display:flex; flex-direction:column; gap:12px; }
+    .num { color:var(--accent); font-weight:700; font-size:.78rem; letter-spacing:.12em; }
+    .tags { display:flex; flex-wrap:wrap; gap:7px; list-style:none; padding:0; margin:auto 0 0; }
+    .tags li { padding:4px 10px; font-size:.78rem; border-radius:99px; border:1px solid #45604f; color:#d1e8d1; }
+    .project-link { color:var(--accent); font-size:.9rem; font-weight:700; width:fit-content; text-decoration:underline; text-underline-offset:4px; margin-top:5px; }
+    .skill-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+    .skill-grid .card { gap:14px; }
+    .skill-grid .tags { margin:0; }
+    .edu { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+    .detail { font-size:.88rem; color:var(--muted); }
+    .contact { background:var(--panel); border:1px solid var(--line); border-radius:24px; padding:36px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:24px; }
+    .contact .actions { margin:0; }
+    footer { border-top:1px solid var(--line); padding:24px 0 40px; color:var(--muted); font-size:.85rem; display:flex; justify-content:space-between; gap:12px; }
+    @media(max-width:800px){ .wrap { width:min(100% - 32px,1100px); } .hero { grid-template-columns:1fr; gap:28px; padding:50px 0; min-height:unset; } .hero-card { min-height:unset; } .monogram { font-size:3.8rem; } .grid { grid-template-columns:1fr; } section { padding:42px 0; } .sec-head { display:block; } }
+    @media(max-width:480px){ .nav { align-items:flex-start; flex-direction:column; gap:10px; } .navlinks { gap:14px; } .skill-grid,.edu { grid-template-columns:1fr; } .card,.contact { padding:20px; } .actions .btn { width:100%; } .contact .actions { width:100%; } footer { flex-direction:column; } }
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn:hover{transform:none}}
+    @media print { body { background:white;color:black; } .wrap {width:100%;} .nav,.actions,footer {display:none} .hero { min-height:0;padding:15px 0;grid-template-columns:1fr} .hero-card {display:none} h1 {font-size:36px} section {padding:20px 0;break-inside:avoid} .card,.contact {background:white;border-color:#bbb;color:#111} .muted,.detail,.intro,.eyebrow,.role,.num,.project-link,.tags li{color:#222} .tags li{border-color:#bbb} }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <a class="brand" href="#home" aria-label="Megha Mahajan home">MM / PORTFOLIO</a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+    </header>
+    <main id="home">
+      <div class="hero">
+        <div>
+          <div class="eyebrow">Bengaluru, India · 2026 graduate</div>
+          <h1>Megha<br>Mahajan.</h1>
+          <p class="role">Java Full Stack Developer</p>
+          <p class="intro">Computer Science engineering graduate with Java full-stack training at JSpiders. I enjoy building backend services, REST APIs and database-driven applications that solve practical problems.</p>
+          <div class="actions">
+            <a class="btn primary" href="#projects">Explore my projects ↓</a>
+            <a class="btn" href="https://github.com/Megha-mahajan27" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          </div>
+        </div>
+        <aside class="hero-card" aria-label="Availability">
+          <div class="monogram" aria-hidden="true">MM.</div>
+          <div class="status"><span class="dot" aria-hidden="true"></span> Open to entry-level roles</div>
+          <p class="label">Java Developer · Backend Developer · Full Stack Developer</p>
+          <p class="label">Available to join immediately</p>
+        </aside>
+      </div>
+
+      <section id="projects">
+        <div class="sec-head"><div><div class="eyebrow">01 / Selected work</div><h2>Projects I’ve built</h2></div><p class="muted">Code, problem solving and practical learning.</p></div>
+        <div class="grid">
+          <article class="card">
+            <span class="num">01 / BACKEND</span>
+            <h3>Employee Management System</h3>
+            <p class="muted">A database-backed application for managing employee records with create, read, update and delete operations, REST APIs and Spring Data JPA.</p>
+            <ul class="tags"><li>Java</li><li>Spring Boot</li><li>REST</li><li>MySQL</li></ul>
+            <a class="project-link" href="https://github.com/Megha-mahajan27/Employee-Management-System" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+          </article>
+          <article class="card">
+            <span class="num">02 / COMPUTER VISION</span>
+            <h3>AI Virtual Mouse Control</h3>
+            <p class="muted">A Python and OpenCV project that uses the webcam to recognize hand gestures and translate them into mouse movement and clicks.</p>
+            <ul class="tags"><li>Python</li><li>OpenCV</li><li>Hand gestures</li></ul>
+            <a class="project-link" href="https://github.com/Megha-mahajan27/virtual_mouse_using_hand_gesture" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+          </article>
+          <article class="card">
+            <span class="num">03 / IMAGE PROCESSING</span>
+            <h3>Brain Tumor Detection</h3>
+            <p class="muted">An academic image-processing project exploring MRI preprocessing and segmentation with Python and computer vision. Not a clinical diagnostic tool.</p>
+            <ul class="tags"><li>Python</li><li>OpenCV</li><li>NumPy</li></ul>
+            <a class="project-link" href="https://github.com/Megha-mahajan27/braintumor-detection-using-image-processing" target="_blank" rel="noopener noreferrer">View repository ↗</a>
+          </article>
+        </div>
+        <div class="actions"><a class="btn" href="https://github.com/Megha-mahajan27?tab=repositories" target="_blank" rel="noopener noreferrer">More projects on GitHub ↗</a></div>
+      </section>
+
+      <section id="skills">
+        <div class="sec-head"><div><div class="eyebrow">02 / My toolkit</div><h2>Technical skills</h2></div></div>
+        <div class="skill-grid">
+          <div class="card"><h3>Programming</h3><ul class="tags"><li>Java</li><li>SQL</li><li>JavaScript</li><li>Python</li><li>OOP</li><li>Data structures</li></ul></div>
+          <div class="card"><h3>Backend development</h3><ul class="tags"><li>Spring Boot</li><li>Spring MVC</li><li>Hibernate</li><li>Spring Data JPA</li><li>REST APIs</li><li>JDBC</li><li>Servlets</li><li>JSP</li></ul></div>
+          <div class="card"><h3>Frontend</h3><ul class="tags"><li>HTML5</li><li>CSS3</li><li>JavaScript</li></ul></div>
+          <div class="card"><h3>Databases &amp; tools</h3><ul class="tags"><li>MySQL</li><li>PostgreSQL</li><li>Git</li><li>GitHub</li><li>Postman</li><li>Eclipse</li><li>VS Code</li></ul></div>
+        </div>
+      </section>
+
+      <section id="education">
+        <div class="sec-head"><div><div class="eyebrow">03 / Foundation</div><h2>Education &amp; training</h2></div></div>
+        <div class="edu">
+          <div class="card"><span class="num">2022–2026</span><h3>B.E. Computer Science &amp; Engineering</h3><p>Bahubali College of Engineering, Shravanabelagola</p><p class="detail">CGPA: 8.2 / 10</p></div>
+          <div class="card"><span class="num">COMPLETED</span><h3>Java Full Stack Development</h3><p>JSpiders, Rajajinagar, Bengaluru</p><p class="detail">Java, web development, databases and Spring Boot.</p></div>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="contact">
+          <div><div class="eyebrow">04 / Let's connect</div><h2>Ready for my next role.</h2><p class="muted">I’m looking for a full-time software development opportunity where I can learn, contribute and grow.</p></div>
+          <div class="actions"><a class="btn primary" href="https://www.linkedin.com/in/megha-mahajan-5a618b434/" target="_blank" rel="noopener noreferrer">Connect on LinkedIn ↗</a><a class="btn" href="https://github.com/Megha-mahajan27" target="_blank" rel="noopener noreferrer">My GitHub ↗</a></div>
+        </div>
+      </section>
+    </main>
+    <footer><span>© 2026 Megha Mahajan</span><span>Built with HTML &amp; CSS.</span></footer>
+  </div>
+</body>
+</html>
